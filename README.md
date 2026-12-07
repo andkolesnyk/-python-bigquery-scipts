@@ -1,1 +1,1 @@
-# -python-bigquery-scipts
+# -python-bigquery-scripts
